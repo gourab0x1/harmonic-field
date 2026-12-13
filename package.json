@@ -1,0 +1,22 @@
+{
+  "name": "harmonic-field",
+  "version": "0.1.0",
+  "description": "Lightweight React + HTML5 Canvas generative wave field with pointer physics and reduced-motion support.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "keywords": [
+    "react",
+    "canvas",
+    "generative-art",
+    "motion",
+    "design-engineering"
+  ],
+  "author": "Gourab Paul <gourabx01@gmail.com>",
+  "license": "MIT"
+}
