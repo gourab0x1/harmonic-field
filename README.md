@@ -1,5 +1,7 @@
 # harmonic-field
 
+[![CI](https://github.com/gourab0x1/harmonic-field/actions/workflows/ci.yml/badge.svg)](https://github.com/gourab0x1/harmonic-field/actions/workflows/ci.yml)
+
 Lightweight, zero-dependency React + HTML5 Canvas generative wave field with pointer attraction and accessibility built in. Extracted from studio design-engineering work at [Kynetiq Labs](https://www.kynetiqlabs.com).
 
 ## Features
